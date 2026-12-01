@@ -82,10 +82,7 @@ fun FishingApp() {
                     screen = it
                 }
 
-                "map" -> PlaceholderScreen(
-                    "Fishing Map",
-                    "The fishing map will appear here."
-                )
+                "map" -> MapScreen()
 
                 "scan" -> PlaceholderScreen(
                     "Scan a Fish",
